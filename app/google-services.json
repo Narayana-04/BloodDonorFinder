@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "299111737167",
+    "project_id": "blooddonorfinder-24169",
+    "storage_bucket": "blooddonorfinder-24169.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:299111737167:android:0199dea2a26286bf0a473a",
+        "android_client_info": {
+          "package_name": "com.example.blooddonorfinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAU0hdGVkPPSXimtIuD_xMgmD9KNz8rM8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
